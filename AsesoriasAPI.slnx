@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AsesoriasAPI/AsesoriasAPI.csproj" />
+  <Project Path="AsesoriasCore/AsesoriasCore.csproj" Id="6cff59b5-1103-4f2b-aade-1da4ed049d42" />
+</Solution>
